@@ -1,0 +1,20 @@
+{
+  "name": "uhashring",
+  "package": "uhashring",
+  "version": "1.0.0",
+  "title": "مكتبة uhashring — مكتبة uhashring للغة APL للغة APL",
+  "description": "مكتبة uhashring للغة APL. كلمات عربية للغة APL تلف حزمة uhashring.",
+  "entry": "uhashring_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "uhashring"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "uhashring"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-uhashring"
+}
